@@ -1,0 +1,18 @@
+Event	ID	Name			Wwise Object Path	Notes
+	210615102	Stop_Game			\Global Event\Stop_Game	
+	1114964412	Start_Game			\Global Event\Start_Game	
+	1156974621	Play_AmbCricketLoop			\Ambience Events\Play_AmbCricketLoop	
+	2498808510	Play_VOEnterRoom			\Dialouge Events\Play_VOEnterRoom	
+	2513692853	Play_MXOverworld			\Music Events\Play_MXOverworld	
+	2960666077	Play_Hit			\SFX Events\Play_Hit	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1493153371	PlayerSpeed			\Default Work Unit\PlayerSpeed	
+	2801359654	PitchParameter			\Default Work Unit\PitchParameter	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	266850583	Town Theme 85bpm [v1]	Z:\Volumes\My Tardis\Unity\WwiseUnity Integration Presentation_Wwise\.cache\28\{2825D5F0-537C-FB27-C2F1-598659423E7F}.wem		\Interactive Music Hierarchy\Music Segment\MX\MX_Overworld_Loop\Town Theme 85bpm [v1]		14095216
+	479431420	wallHit_snake	Z:\Volumes\My Tardis\Unity\WwiseUnity Integration Presentation_Wwise\.cache\9E\{9EE6F031-CEF9-1873-97AB-1EBCE98E5324}.wem		\Actor-Mixer Hierarchy\SFX\wallHit_snake		7378
+	566790295	Amb_Cricket_Loop	Z:\Volumes\My Tardis\Unity\WwiseUnity Integration Presentation_Wwise\.cache\57\{572B8A24-F205-34D0-B36E-CC2AD1E4AB47}.wem		\Actor-Mixer Hierarchy\Ambience\Amb_Cricket_Loop		19576408
+	858924320	VO_EnterRoom_Dialouge	Z:\Volumes\My Tardis\Unity\WwiseUnity Integration Presentation_Wwise\.cache\8D\{8D73626B-6843-ED46-585B-1B427EA10222}.wem		\Actor-Mixer Hierarchy\Dialouge\VO_EnterRoom_Dialouge		657922
+

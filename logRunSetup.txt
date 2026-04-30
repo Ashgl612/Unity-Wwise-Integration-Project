@@ -1,0 +1,1727 @@
+Unity Editor version:    6000.3.5f1 (a1ec4b2f2d19)
+Branch:                  6000.3/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 15.7.5 (Build 24G624)
+Darwin version:          24.6.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        16384 MB
+Date:                    2026-04-27T23:16:24Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-mahshad doesn't exist
+Launching external process: /Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Helpers/UnityLicensingClient.app/Contents/MacOS/Unity.Licensing.Client
+[Licensing::Module] Successfully launched the LicensingClient (PId: 29208)
+Launching external process: /Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Resources/PackageManager/Server/UnityPackageManager
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/MacOS/Unity
+-batchmode
+-nographics
+-logFile
+logRunSetup.txt
+-projectPath
+/Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp
+-executeMethod
+WwiseSetupWizard.RunSetup
+-quit
+Successfully changed project path to: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp
+/Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [8513479232]  Target information:
+
+Player connection [8513479232]  * "[IP] 192.168.0.236 [Port] 55504 [Flags] 2 [Guid] 2971985072 [EditorId] 2971985072 [Version] 1048832 [Id] OSXEditor(0,MacBookPro.cable.rcn.com) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8513479232] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8513479232] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-29207" after 0.3 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahshad" at "2026-04-27T23:16:25.316077Z"
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              d1917804109e4767ac94fadfc5d72957
+  Correlation Id:          77ffae6b8ef6d0a89a5acb29e47d1dae
+  External correlation Id: 5035395251598678167
+  Machine Id:              SNuywjwCfAKZ0gra0DzyWu9ASrk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mahshad" (connect: 0.38s, validation: 0.03s, handshake: 0.25s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mahshad-notifications" at "2026-04-27T23:16:25.597545Z"
+[Licensing::Module] Connected to LicensingClient (PId: 29208, launch time: 0.01, total connection time: 0.66s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-KP7C-R7VB-XBZK-8D5M-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 2475923283386-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-KP7C-R7VB-XBZK-8D5M-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 2475923283386-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.69s
+[Licensing::Module] Licensing is initialized (took 0.30s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-KP7C-R7VB-XBZK-8D5M-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 2475923283386-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.22 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.5f1 (a1ec4b2f2d19)
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Resources/Scripting/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56207
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.3.5f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Registered in 0.002766 seconds.
+- Loaded All Assemblies, in  0.390 seconds
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.345 seconds
+Domain Reload Profiling: 736ms
+	BeginReloadAssembly (111ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (7ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (48ms)
+	LoadAllAssembliesAndSetupDomain (180ms)
+		LoadAssemblies (105ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (176ms)
+			TypeCache.Refresh (174ms)
+				TypeCache.ScanAssembly (159ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (346ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (312ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (44ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (85ms)
+			ProcessInitializeOnLoadAttributes (114ms)
+			ProcessInitializeOnLoadMethodAttributes (64ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-KP7C-R7VB-XBZK-8D5M-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 2475923283386-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Done resolving packages in 1.39 seconds
+[Licensing::Client] Successfully resolved entitlement details
+4 packages have invalid signatures. For more details, check the Package Manager window (Window > Package Management -> Package Manager).
+[Package Manager] Registered 51 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.11.2 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.collab-proxy@1ec4e416a4af)
+    com.unity.inputsystem@1.17.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.inputsystem@02433b2481ab)
+    com.unity.timeline@1.8.10 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.timeline@7f8b2fb101b6)
+    com.unity.visualscripting@1.9.9 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.visualscripting@191c0d7e3b69)
+    com.unity.ide.visualstudio@2.0.26 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.ide.rider@3.0.38 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.ide.rider@1f60b3138684)
+    com.unity.editorcoroutines@1.0.1 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.editorcoroutines@54394ed3283c)
+    com.unity.performance.profile-analyzer@1.2.4 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.performance.profile-analyzer@0516b3a47353)
+    com.unity.testtools.codecoverage@1.2.7 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.testtools.codecoverage@e4e5058206c0)
+    com.unity.settings-manager@2.1.1 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.settings-manager@0b8638c5ce86)
+  Built-in packages:
+    com.unity.feature.development@1.0.2 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.feature.development@767aadbc6eb7)
+    com.unity.multiplayer.center@1.0.1 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.ugui@2.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.ugui@1890c14c96ff)
+    com.unity.modules.accessibility@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.modules.hierarchycore)
+    com.unity.test-framework@1.6.0 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ext.nunit@2.0.5 (location: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/Library/PackageCache/com.unity.ext.nunit@d8c07649098d)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+[ScriptCompilation] Requested script compilation because: Assembly Definition File(s) changed
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/ilpp.sock-a71df08c1e459bcdbf7c569fb520dd32
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Content root path: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp/
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 41.8319ms
+Starting: /Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Resources/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/200b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 0s200ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/200b0aE-inputdata.json
+[292/455    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/UnityEngine.TestRunner.dll.mvfrm
+[293/455    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/UnityEngine.UI.dll.mvfrm
+*** Tundra requires additional run (0.18 seconds), 2 items updated, 291 evaluatedStarting: /Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Resources/Scripting/netcorerun/netcorerun "/Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Resources/BuildPipeline/ScriptCompilationBuildProgram.exe" "Library/Bee/200b0aE.dag.json" "Library/Bee/200b0aE-inputdata.json" "Library/Bee/buildprogram0.traceevents"
+
+WorkingDir: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp
+ExitCode: 0 Duration: 0s563ms
+Starting: /Applications/Unity/Hub/Editor/6000.3.5f1/Unity.app/Contents/Resources/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/200b0aE.dag" --continue-on-failure --dagfilejson="Library/Bee/200b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: /Volumes/My Tardis/Unity/Wwise Integration Presentation_WwiseIntegrationTemp
+ExitCode: 0 Duration: 3s228ms
+Finished compiling graph: 562 nodes, 9470 flattened edges (8736 ToBuild, 98 ToUse), maximum node priority 381
+[154/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEngine.TestRunner.rsp2
+[157/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEditor.TestRunner.UnityAdditionalFile.txt
+[158/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEngine.TestRunner.UnityAdditionalFile.txt
+[159/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEngine.UI.UnityAdditionalFile.txt
+[160/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEditor.UI.rsp2
+[161/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.rsp2
+[162/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEditor.UI.UnityAdditionalFile.txt
+[165/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Logging.rsp2
+[166/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.UnityAdditionalFile.txt
+[167/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEngine.UI.rsp2
+[168/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEditor.TestRunner.rsp2
+[170/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Logging.dll.mvfrm.rsp
+[173/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Utilities.rsp2
+[175/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Logging.UnityAdditionalFile.txt
+[176/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Core.UnityAdditionalFile.txt
+[177/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Logging.rsp
+[178/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.ProjectDatabase.rsp2
+[179/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Core.rsp2
+[180/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Utilities.dll.mvfrm.rsp
+[181/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Utilities.UnityAdditionalFile.txt
+[182/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.ProjectDatabase.UnityAdditionalFile.txt
+[183/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Flow.rsp2
+[184/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.rsp2
+[185/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Flow.UnityAdditionalFile.txt
+[187/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.ProjectDatabase.dll.mvfrm.rsp
+[188/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.UnityAdditionalFile.txt
+[192/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Core.Editor.rsp2
+[193/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.ProjectDatabase.rsp
+[194/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Core.Editor.UnityAdditionalFile.txt
+[195/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.WwiseTypes.rsp2
+[196/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Utilities.rsp
+[197/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.dll.mvfrm.rsp
+[198/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Flow.Editor.rsp2
+[199/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.rsp
+[201/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Flow.Editor.UnityAdditionalFile.txt
+[202/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.WwiseTypes.UnityAdditionalFile.txt
+[205/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.State.rsp2
+[208/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InternalAPIEngineBridge.004.rsp2
+[209/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.WwiseTypes.rsp
+[210/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.WwiseTypes.dll.mvfrm.rsp
+[213/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.State.UnityAdditionalFile.txt
+[215/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InternalAPIEngineBridge.004.UnityAdditionalFile.txt
+[216/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.rsp2
+[217/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Timeline.rsp2
+[218/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.UnityAdditionalFile.txt
+[219/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Timeline.UnityAdditionalFile.txt
+[220/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Ak.Wwise.Api.WAAPI.rsp2
+[221/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.dll.mvfrm.rsp
+[222/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Ak.Wwise.Api.WAAPI.UnityAdditionalFile.txt
+[224/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TextMeshPro.rsp2
+[225/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.rsp
+[226/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TextMeshPro.UnityAdditionalFile.txt
+[227/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.PlasticSCM.Editor.rsp2
+[228/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.PlasticSCM.Editor.UnityAdditionalFile.txt
+[229/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.State.Editor.rsp2
+[230/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Ak.Wwise.Api.WAAPI.dll.mvfrm.rsp
+[231/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.State.Editor.UnityAdditionalFile.txt
+[232/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.rsp2
+[233/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.UnityAdditionalFile.txt
+[234/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Settings.Editor.rsp2
+[235/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.rsp2
+[237/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.UnityAdditionalFile.txt
+[238/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Settings.Editor.UnityAdditionalFile.txt
+[239/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Common.rsp2
+[242/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Ak.Wwise.Api.WAAPI.rsp
+[246/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.Editor.UnityAdditionalFile.txt
+[249/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.Editor.rsp2
+[251/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Common.UnityAdditionalFile.txt
+[256/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.Editor.rsp2
+[257/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.rsp2
+[258/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.Editor.UnityAdditionalFile.txt
+[259/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.Editor.dll.mvfrm.rsp
+[261/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.UnityAdditionalFile.txt
+[263/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.dll.mvfrm.rsp
+[264/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.Editor.dll.mvfrm.rsp
+[265/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.DocCodeExamples.UnityAdditionalFile.txt
+[266/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.DocCodeExamples.rsp2
+[269/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.Editor.rsp
+[270/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.Editor.rsp
+[271/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.rsp
+[272/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.TestFramework.UnityAdditionalFile.txt
+[274/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.TestFramework.rsp2
+[275/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.ForUI.UnityAdditionalFile.txt
+[276/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.DocCodeSamples.UnityAdditionalFile.txt
+[278/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableInstaller.UnityAdditionalFile.txt
+[279/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.Editor.dll.mvfrm.rsp
+[280/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableInstaller.rsp2
+[281/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.ForUI.rsp2
+[282/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.DocCodeSamples.rsp2
+[283/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.Editor.rsp2
+[284/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.Editor.UnityAdditionalFile.txt
+[285/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.UnityAdditionalFile.txt
+[286/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableInstaller.dll.mvfrm.rsp
+[288/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.CollabProxy.Editor.UnityAdditionalFile.txt
+[291/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.rsp2
+[293/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Performance.Profile-Analyzer.Editor.rsp2
+[294/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.PlasticSCM.Editor.Entities.rsp2
+[295/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TestTools.CodeCoverage.Editor.UnityAdditionalFile.txt
+[296/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Performance.Profile-Analyzer.Editor.UnityAdditionalFile.txt
+[298/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.CollabProxy.Editor.rsp2
+[299/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.PlasticSCM.Editor.Entities.UnityAdditionalFile.txt
+[301/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TestTools.CodeCoverage.Editor.rsp2
+[302/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.EditorCoroutines.Editor.rsp2
+[303/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Timeline.Editor.UnityAdditionalFile.txt
+[304/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TextMeshPro.Editor.UnityAdditionalFile.txt
+[307/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableUpdater.UnityAdditionalFile.txt
+[308/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEditor.UI.Analytics.UnityAdditionalFile.txt
+[309/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.TextMeshPro.Editor.rsp2
+[310/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Timeline.Editor.rsp2
+[312/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.EditorCoroutines.Editor.UnityAdditionalFile.txt
+[313/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableUpdater.rsp2
+[314/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/UnityEditor.UI.Analytics.rsp2
+[315/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualStudio.Editor.rsp2
+[318/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualStudio.Editor.UnityAdditionalFile.txt
+[319/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.rsp2
+[322/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Rider.Editor.UnityAdditionalFile.txt
+[323/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.UnityAdditionalFile.txt
+[324/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Shared.Editor.UnityAdditionalFile.txt
+[328/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.Rider.Editor.rsp2
+[329/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableUpdater.dll.mvfrm.rsp
+[342/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableInstaller.rsp
+[343/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.Editor.rsp
+[344/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Shared.Editor.rsp2
+[345/559    0s] WriteText Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableUpdater.rsp
+[354/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/UnityEditor.TestRunner.dll.mvfrm
+[359/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/UnityEditor.UI.dll.mvfrm
+[364/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Ak.Wwise.Api.WAAPI.dll.mvfrm
+[365/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.InternalAPIEngineBridge.004.dll.mvfrm
+[368/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.dll.mvfrm
+[369/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.ProjectDatabase.dll.mvfrm
+[370/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.dll.mvfrm
+[372/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.WwiseTypes.dll.mvfrm
+[373/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Timeline.dll.mvfrm
+[374/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Logging.dll.mvfrm
+[375/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Utilities.dll.mvfrm
+[376/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.dll.mvfrm
+[380/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.PlasticSCM.Editor.dll.mvfrm
+[383/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.TextMeshPro.dll.mvfrm
+[386/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.Editor.dll.mvfrm
+[387/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.dll.mvfrm
+[388/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.dll.mvfrm
+[392/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Common.dll.mvfrm
+[396/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.Editor.dll.mvfrm
+[397/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Core.dll.mvfrm
+[400/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.dll.mvfrm
+[401/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.TestFramework.dll.mvfrm
+[402/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.ForUI.dll.mvfrm
+[403/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Multiplayer.Center.Editor.dll.mvfrm
+[404/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/UnityEditor.UI.Analytics.dll.mvfrm
+[405/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.TextMeshPro.Editor.dll.mvfrm
+[406/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.PlasticSCM.Editor.Entities.dll.mvfrm
+[407/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Flow.dll.mvfrm
+[410/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Core.Editor.dll.mvfrm
+[411/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.CollabProxy.Editor.dll.mvfrm
+[412/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Timeline.Editor.dll.mvfrm
+[413/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.Editor.dll.mvfrm
+[416/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.DocCodeSamples.dll.mvfrm
+[417/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableInstaller.dll.mvfrm
+[418/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableUpdater.dll.mvfrm
+[423/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.State.dll.mvfrm
+[473/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.DocCodeExamples.dll.mvfrm
+[474/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Performance.Profile-Analyzer.Editor.dll.mvfrm
+[481/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.EditorCoroutines.Editor.dll.mvfrm
+[483/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Flow.Editor.dll.mvfrm
+[487/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualStudio.Editor.dll.mvfrm
+[488/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Rider.Editor.dll.mvfrm
+[498/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.dll.mvfrm
+[499/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.State.Editor.dll.mvfrm
+[507/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.VisualScripting.Shared.Editor.dll.mvfrm
+[511/559    1s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.Settings.Editor.dll.mvfrm
+[512/559    1s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Logging.dll (+2 others)
+[514/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.Logging.dll
+[515/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.Logging.pdb
+[519/559    0s] MovedFromExtractor-Combine Library/Bee/artifacts/200b0aE.dag/Unity.TestTools.CodeCoverage.Editor.dll.mvfrm
+[523/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Utilities.dll (+2 others)
+[524/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.Utilities.dll
+[525/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.Utilities.pdb
+[526/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.ProjectDatabase.dll (+2 others)
+[527/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.ProjectDatabase.pdb
+[528/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.ProjectDatabase.dll
+[529/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.dll (+2 others)
+[530/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.API.pdb
+[531/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.API.dll
+[532/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.WwiseTypes.dll (+2 others)
+[533/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.API.WwiseTypes.pdb
+[534/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.API.WwiseTypes.dll
+[535/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/Ak.Wwise.Api.WAAPI.dll (+2 others)
+[536/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.dll (+2 others)
+[537/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.dll (+2 others)
+[538/559    0s] CopyFiles Library/ScriptAssemblies/Ak.Wwise.Api.WAAPI.dll
+[539/559    0s] CopyFiles Library/ScriptAssemblies/Ak.Wwise.Api.WAAPI.pdb
+[540/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.Timeline.dll
+[541/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.Timeline.pdb
+[542/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.MonoBehaviour.dll
+[543/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.MonoBehaviour.pdb
+[544/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.API.Editor.dll (+2 others)
+Assets/Wwise/API/Editor/WwiseWindows/AkWwisePicker.cs(45,26): warning CS0618: 'TreeViewState' is obsolete: 'TreeViewState is now deprecated. You can likely now use TreeViewState<int> instead and not think more about it. But if you were using that identifier to store InstanceID data, you should instead opt to upgrade your TreeViews to use TreeViewState<InstanceID> to get the proper typing.'
+[545/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.API.Editor.pdb
+[546/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.API.Editor.dll
+[547/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.Timeline.Editor.dll (+2 others)
+[548/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.Timeline.Editor.dll
+[549/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.Timeline.Editor.pdb
+[550/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.MonoBehaviour.Editor.dll (+2 others)
+Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs(312,15): warning CS0618: 'EditorUtility.InstanceIDToObject(int)' is obsolete: 'InstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.'
+Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs(435,15): warning CS0618: 'EditorUtility.InstanceIDToObject(int)' is obsolete: 'InstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.'
+[551/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.MonoBehaviour.Editor.pdb
+[552/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.MonoBehaviour.Editor.dll
+[553/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableUpdater.dll (+2 others)
+[554/559    0s] Csc Library/Bee/artifacts/200b0aE.dag/AK.Wwise.Unity.AddressableInstaller.dll (+2 others)
+[555/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.AddressableInstaller.dll
+[556/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.AddressableUpdater.dll
+[557/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.AddressableUpdater.pdb
+[558/559    0s] CopyFiles Library/ScriptAssemblies/AK.Wwise.Unity.AddressableInstaller.pdb
+*** Tundra build success (3.21 seconds), 210 items updated, 559 evaluated
+Assets/Wwise/API/Editor/WwiseWindows/AkWwisePicker.cs(45,26): warning CS0618: 'TreeViewState' is obsolete: 'TreeViewState is now deprecated. You can likely now use TreeViewState<int> instead and not think more about it. But if you were using that identifier to store InstanceID data, you should instead opt to upgrade your TreeViews to use TreeViewState<InstanceID> to get the proper typing.'
+Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs(312,15): warning CS0618: 'EditorUtility.InstanceIDToObject(int)' is obsolete: 'InstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.'
+Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs(435,15): warning CS0618: 'EditorUtility.InstanceIDToObject(int)' is obsolete: 'InstanceIDToObject(int) is obsolete. Use EditorUtility.EntityIdToObject instead.'
+AssetDatabase: script compilation time: 4.637890s
+Begin MonoManager ReloadAssembly
+Total cache size 147363558
+- Loaded All Assemblies, in  0.676 seconds
+Start importing Assets/Wwise using Guid(70f46ec8311f2480aa27c04d62137be3) (DefaultImporter) -> (artifact id: '5ff3220cdaef7f39223fb758508786b3') in 0.014515791 seconds
+Start importing Assets/StreamingAssets using Guid(f9c5cc8520bea4591b38cbe8a8b14f9f) (DefaultImporter) -> (artifact id: 'df1dce0786704f9a85da3ac2af46630e') in 0.001879375 seconds
+Start importing Assets/Wwise/Gizmos using Guid(0070cb6abc20a4973ad472f8dc7af432) (DefaultImporter) -> (artifact id: 'afc40664d986f67ac1afeb2650e4efb3') in 0.000773834 seconds
+Start importing Assets/Wwise/Editor using Guid(e205eb1566df14593b126211025aa46d) (DefaultImporter) -> (artifact id: '4985c7cb5aeab6180630e2c0e8456f5f') in 0.000689583 seconds
+Start importing Assets/Wwise/Documentation using Guid(e3c3eb6dbb9184e2a86f368e9595c9b7) (DefaultImporter) -> (artifact id: 'f5e3ed2cd7bc5df3280674f0b362cc19') in 0.000557167 seconds
+Start importing Assets/Wwise/Tools using Guid(e7c8dd00f3b2c4b239461ccea6e6b3c0) (DefaultImporter) -> (artifact id: '54d97d14ad6a56e41a4bd10b9d043c62') in 0.000587 seconds
+Start importing Assets/Wwise/Timeline using Guid(6951a91f461a04eb68501cfefbef1520) (DefaultImporter) -> (artifact id: '93edff165888af33878a8f3fa1ef5429') in 0.000539375 seconds
+Start importing Assets/Wwise/MonoBehaviour using Guid(1dfb79c27033245178e722fe09560016) (DefaultImporter) -> (artifact id: '49b728fbb3fccc4b805698780f0e3a78') in 0.000552834 seconds
+Start importing Assets/Wwise/API using Guid(5d639c83392a547ec90cf49dd9d6714c) (DefaultImporter) -> (artifact id: 'f2e8d11680b31b51b9a86eabc2a18a57') in 0.000652416 seconds
+Start importing Assets/Wwise/Logging using Guid(9dbbd4568027949449c17268e36e1886) (DefaultImporter) -> (artifact id: 'f2946b0ebb138161a19a4fd4b27408c4') in 0.000645417 seconds
+Start importing Assets/Wwise/Utilities using Guid(fe246b4a7b4d145019ccc8f279812abd) (DefaultImporter) -> (artifact id: '10a194c6cac1eabf6262dd66f1f4ac31') in 0.000664375 seconds
+Start importing Assets/Wwise/ProjectDatabase using Guid(dff472d291da044d0abb53cbe4d63452) (DefaultImporter) -> (artifact id: 'feb8f8612c6418102a20b8bf73775fe3') in 0.000553625 seconds
+Start importing Assets/Wwise/Logging/Runtime using Guid(108dae0f6b9b947cca1d9ea51ea0637b) (DefaultImporter) -> (artifact id: '59d0daaa469fcfcb83a629ed32708a09') in 0.0005315 seconds
+Start importing Assets/Wwise/MonoBehaviour/Editor using Guid(d0b565e48615a4c24a5ce45732d31d38) (DefaultImporter) -> (artifact id: 'b12eb7a3ef634a9663fc17169c742280') in 0.001468542 seconds
+Start importing Assets/Wwise/Tools/AddressableUpdater using Guid(712369f60d8894cb7a11ab207fa33e74) (DefaultImporter) -> (artifact id: 'da087a116eee283019852b53f6528a05') in 0.000723458 seconds
+Start importing Assets/Wwise/Utilities/Runtime using Guid(c16bacd7d3f8a46de8b658a1c86d5dc5) (DefaultImporter) -> (artifact id: '6492e0f6793271369c781b2df4074ce1') in 0.000632583 seconds
+Start importing Assets/Wwise/Documentation/Windows using Guid(d36bff3b3b45b46e6a9cf43ccdc56bd2) (DefaultImporter) -> (artifact id: '9ee27210ad8d771b9a00ffced786d67a') in 0.00071775 seconds
+Start importing Assets/Wwise/Timeline/Editor using Guid(16a7fe57b16e0433b9f34dec68167784) (DefaultImporter) -> (artifact id: '81d37d5248ce4d655c255a3cf19c2b81') in 0.00073225 seconds
+Start importing Assets/Wwise/Documentation/AppleCommon using Guid(46a0b5fd9367446a68746edfe4605e47) (DefaultImporter) -> (artifact id: '688af781228109b0a69e009099c08b72') in 0.000735416 seconds
+Start importing Assets/Wwise/API/Editor using Guid(566c46c55750e423fa31d40c174191df) (DefaultImporter) -> (artifact id: '104a1f780855c3772bcac824d6b02022') in 0.000560791 seconds
+Start importing Assets/Wwise/Tools/AddressableInstaller using Guid(4782629e64e0847899daeb996edb8503) (DefaultImporter) -> (artifact id: '815add9a4aef547d368899a6a0ffcbc1') in 0.000675416 seconds
+Start importing Assets/Wwise/MonoBehaviour/Runtime using Guid(287345c9d079548b9a1e3143c44817b7) (DefaultImporter) -> (artifact id: '9d0e68dfbefd4b61cbcd198bd6bb5e58') in 0.000698875 seconds
+Start importing Assets/Wwise/API/Runtime using Guid(591c1d93fb3894c8b9c1d6f79d240aba) (DefaultImporter) -> (artifact id: '4c5652d80c3d6a67c991c037ff4431a4') in 0.000752 seconds
+Start importing Assets/Wwise/Timeline/Runtime using Guid(3aa700c07f8264166ac09d98246cb0fd) (DefaultImporter) -> (artifact id: '49b94e9080ef3fe68abff923ec57b0c4') in 0.0007635 seconds
+Start importing Assets/Wwise/Editor/ProjectData using Guid(2d3edc8311d5e4d8fb8fea4694858ac7) (DefaultImporter) -> (artifact id: 'ba656a72523c38a39cb9b486b651305c') in 0.000869958 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime using Guid(de28cc50a2ee541bab0091ee5bcb5712) (DefaultImporter) -> (artifact id: '6b8f6cbc6db59219555e3d7443f6e298') in 0.00085725 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins using Guid(01af541f3be844a39ba5e8ac76ae693a) (DefaultImporter) -> (artifact id: 'a142616f2c3f1caaf1e48ad3c04195cb') in 0.0007515 seconds
+Start importing Assets/Wwise/API/Runtime/WwiseTypes using Guid(11defc9a1dd2a4650a2a748261e44acb) (DefaultImporter) -> (artifact id: '4d7caa938cbf545f72b36d929a193e0d') in 0.000714917 seconds
+Start importing Assets/Wwise/Documentation/Windows/en using Guid(124c719f19c9d4cba8797c25f38b7db9) (DefaultImporter) -> (artifact id: '3fdee0f8faf75468beeaae9b24001233') in 0.000697292 seconds
+Start importing Assets/Wwise/MonoBehaviour/Editor/EditorPlatformHelpers using Guid(c336899909dda43e38c8013f788da3d4) (DefaultImporter) -> (artifact id: 'c54169b60472a353c3cc6b0e41bcf1ad') in 0.000636333 seconds
+Start importing Assets/Wwise/Documentation/AppleCommon/zh using Guid(b47b7fdf98a0f405c8fd9e11d98912f6) (DefaultImporter) -> (artifact id: '0296811d2395224959c46f232e852e68') in 0.000692 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Plugins using Guid(2526bf9999dcc46ebaa1e6bac8bfe965) (DefaultImporter) -> (artifact id: '8c36c069a45d30b2982e8c60737f179d') in 0.000747333 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Handwritten using Guid(45b325b6880e04bafa70a8cef8988e42) (DefaultImporter) -> (artifact id: 'e1ae58fb36c1ef1814eb6937f6d99816') in 0.000567209 seconds
+Start importing Assets/Wwise/API/Runtime/Generated using Guid(a5d8b1cf27e494dbc8ae8d26402bf746) (DefaultImporter) -> (artifact id: '6333af521960df906a655f8703c0f6bc') in 0.000696833 seconds
+Start importing Assets/Wwise/API/Editor/WwiseMenu using Guid(b577b54ae3bfb4810b5281ace3efc189) (DefaultImporter) -> (artifact id: '285c882415bae5907690841a096fdab5') in 0.000671625 seconds
+Start importing Assets/Wwise/Documentation/AppleCommon/en using Guid(0607f1e3a1e564219af4dac075c651fc) (DefaultImporter) -> (artifact id: '02a6c761e05c57b5365c6846b8a63f3a') in 0.000664875 seconds
+Start importing Assets/Wwise/Documentation/AppleCommon/ja using Guid(47a36b86b512c4c4baa6959945717716) (DefaultImporter) -> (artifact id: '6ca742ca6e16073b35dbd7b4b4fef98c') in 0.000690666 seconds
+Start importing Assets/Wwise/Documentation/Windows/ko using Guid(d79765d5123c94c838601652470718ca) (DefaultImporter) -> (artifact id: '278d82e17d52198f5046fd386b787134') in 0.001451833 seconds
+Start importing Assets/Wwise/API/Runtime/Handwritten using Guid(09203ac5e0fd440ccacdb45983c23a27) (DefaultImporter) -> (artifact id: '2f5030498c0c4180a01e9222a7ec3de2') in 0.000722291 seconds
+Start importing Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard using Guid(f9f27ad05211249b29e91e649e4de36c) (DefaultImporter) -> (artifact id: '967a9d3c6ab867a714bc579708de3b54') in 0.000691792 seconds
+Start importing Assets/Wwise/Documentation/Windows/ja using Guid(2a81cb2bf759b4f4d91e99bcee37a87a) (DefaultImporter) -> (artifact id: '0a1b48b253dd6e677227c8b3e85b3ceb') in 0.000656084 seconds
+Start importing Assets/Wwise/Tools/AddressableUpdater/Editor using Guid(ebc3b1c1ada874187b0df3a4bf832527) (DefaultImporter) -> (artifact id: '4e96e2c74a75b1d10be9f6a84d60b451') in 0.000716584 seconds
+Start importing Assets/Wwise/Tools/AddressableInstaller/Editor using Guid(eb591316344114280af3f48909707470) (DefaultImporter) -> (artifact id: '0030d12b8acc0e6f99454c5082e5b2fc') in 0.000665416 seconds
+Start importing Assets/Wwise/Documentation/AppleCommon/ko using Guid(ad33a4c20d4ca4ee9925905aae77d511) (DefaultImporter) -> (artifact id: 'ff19c575d16c78a70c706f0b8526e52d') in 0.000660375 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows using Guid(be8503a35bf4c4c2389f9b90acbefd6c) (DefaultImporter) -> (artifact id: '9f2ed27877f50c8b75e01ede8947c253') in 0.000668875 seconds
+Start importing Assets/Wwise/API/Editor/WwiseTypes using Guid(dead42bc2c5604a3c81cb1d81bf14594) (DefaultImporter) -> (artifact id: 'a2dc84ba423aad99de8d014061e1c481') in 0.000655292 seconds
+Start importing Assets/Wwise/API/Editor/PluginActivator using Guid(8fdb247e24e9440e8a064c3a6f05d441) (DefaultImporter) -> (artifact id: '22c692753775a7b6d3a1ff056359acd5') in 0.000744333 seconds
+Start importing Assets/Wwise/Documentation/Windows/zh using Guid(bf18d071f0a7443f6b848a2ed089b6df) (DefaultImporter) -> (artifact id: '266aa21153d8af340c0b3080490c9c69') in 0.000519084 seconds
+Start importing Assets/Wwise/API/Editor/WwiseMenu/Common using Guid(204c0e32283f44a2ca45e277a91529ce) (DefaultImporter) -> (artifact id: '8e7a7a689a635af03fb355b5195c79b3') in 0.000774708 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac using Guid(70ba80443d78d4cfe8ca06adf083aea4) (DefaultImporter) -> (artifact id: 'f960af6b83546dbcf060f98842d03a77') in 0.000679708 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Handwritten/Linux using Guid(80fa0315770584fdabc3d09f41b01857) (DefaultImporter) -> (artifact id: 'eeb1fa366b18f9bd46731386b9d87a81') in 0.000692583 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows using Guid(a089a20a3180b4f3e820fa003ab7ed98) (DefaultImporter) -> (artifact id: '68539034a406de8091ab2fc719f6685b') in 0.000669458 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Plugins/Windows using Guid(31b31aec059914006990408830ac6105) (DefaultImporter) -> (artifact id: '9c9c11d6a66925c3914d434c86c8907d') in 0.000734791 seconds
+Start importing Assets/Wwise/API/Editor/WwiseMenu/Windows using Guid(d2443a1a5accc4685b2b6ea00cd20d4d) (DefaultImporter) -> (artifact id: '372663f35e6e4e48a79649e3820dce8a') in 0.000683708 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Handwritten/Common using Guid(23ce8d0e2d6494083aae98962f86e612) (DefaultImporter) -> (artifact id: '426a19640df8d134b1dc0d120256452f') in 0.000662667 seconds
+Start importing Assets/Wwise/API/Editor/PluginActivator/Common using Guid(8320348d4879044b8843aa4c37dd4f22) (DefaultImporter) -> (artifact id: '9a170db592cb5c7b008ab8ec322b41a7') in 0.000665125 seconds
+Start importing Assets/Wwise/API/Runtime/WwiseTypes/WwiseObjects using Guid(95e9ffab07d9d46998f5b4288d747690) (DefaultImporter) -> (artifact id: '53ba889fb0e54510968da2ec00445173') in 0.000661833 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Plugins/Mac using Guid(66a9c441287554cfd94f3d8058431ca5) (DefaultImporter) -> (artifact id: '3236da9a772cef8fd8625d5392345282') in 0.000660459 seconds
+Start importing Assets/Wwise/API/Runtime/Generated/Common using Guid(180c2b4662482451a89ebe02d2600f8c) (DefaultImporter) -> (artifact id: '23d3d91e1125c2664f0788bfb081b1c1') in 0.000678833 seconds
+Start importing Assets/Wwise/API/Runtime/Handwritten/Common using Guid(8860f3440353d4d9789701933f903d7c) (DefaultImporter) -> (artifact id: '2daaad9cc08243d0fd482e9173c4e6d4') in 0.0007 seconds
+Start importing Assets/Wwise/API/Runtime/Generated/Mac using Guid(983ca3b62c7664c6ea38d3a0a56caf6e) (DefaultImporter) -> (artifact id: 'b7d03c510dbf15baf0b3056c261448ef') in 0.0006645 seconds
+Start importing Assets/Wwise/API/Runtime/WwiseTypes/WwiseTypes using Guid(e838e794b47a3459aa1bcd952f4a9856) (DefaultImporter) -> (artifact id: '4218a58d334aabfde62ae1d5405f3fde') in 0.0006945 seconds
+Start importing Assets/Wwise/API/Editor/PluginActivator/Mac using Guid(597d3506d0d1f4de5a1e64c940480859) (DefaultImporter) -> (artifact id: 'fa2832636cc858e3621c032607b15b74') in 0.00067725 seconds
+Start importing Assets/Wwise/API/Runtime/WwiseTypes/WwiseObjectsManagers using Guid(f92ce4811e0a4433fa324cab970e0be1) (DefaultImporter) -> (artifact id: 'f12fef72b25b3a2512cddb67f9fe202b') in 0.000669542 seconds
+Start importing Assets/Wwise/API/Editor/WwiseMenu/Mac using Guid(6a29511b7da6c414b9bef18ec9a932c4) (DefaultImporter) -> (artifact id: 'cafd2b0be04c0b08127e0128ccecd015') in 0.001285541 seconds
+Start importing Assets/Wwise/API/Runtime/Handwritten/Windows using Guid(fa7a40bb9c7d44bd49df54a377cbf367) (DefaultImporter) -> (artifact id: 'a9d3840f6909e0ff81e185fc86afc7e1') in 0.000671834 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Handwritten/Windows using Guid(0b6a0432db06141498ac222cec8d2498) (DefaultImporter) -> (artifact id: '3f80f82496e437fc7e6a09322bae3d47') in 0.000651667 seconds
+Start importing Assets/Wwise/MonoBehaviour/Editor/EditorPlatformHelpers/Mac using Guid(1b4b5cd2fadb749a09c8e3532fc4ecbe) (DefaultImporter) -> (artifact id: 'c9c4b8069bf03fe1913323e9a8859686') in 0.000673459 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons using Guid(bb3f76cdf1f4b435a96660e93f55cd98) (DefaultImporter) -> (artifact id: '54065120a99bd9958dd335057623c6bf') in 0.000762583 seconds
+Start importing Assets/Wwise/MonoBehaviour/Editor/EditorPlatformHelpers/Windows using Guid(1cb8a160e192242c8961a78d000d83c7) (DefaultImporter) -> (artifact id: '293a49d3bb3feee4ed35b82815d72f2a') in 0.000659542 seconds
+Start importing Assets/Wwise/API/Editor/PluginActivator/Windows using Guid(5c192f19cb16a4f71bf8734374113b41) (DefaultImporter) -> (artifact id: '8d3a4ab5e0d6fdd56a0dce8e2f785936') in 0.000654958 seconds
+Start importing Assets/Wwise/API/Runtime/Handwritten/Mac using Guid(fc3ded3e950604c7092d1e6ad6026c1a) (DefaultImporter) -> (artifact id: '9a9b2046c3e26291a346cbc67fd33e58') in 0.00064475 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Handwritten/Mac using Guid(9dfeddfc1b61045a3b45660f2ea4daea) (DefaultImporter) -> (artifact id: '2d445ea0499a37c724acc08f8e238886') in 0.000725833 seconds
+Start importing Assets/Wwise/API/Runtime/Generated/Windows using Guid(3e02e8d8671bc4fe0863417472e17c16) (DefaultImporter) -> (artifact id: '1af3105b3ef70b05267c5c59304b3ef3') in 0.000639292 seconds
+Start importing Assets/Wwise/API/Runtime/Handwritten/WAAPI using Guid(bf9083085e834453686e254526c0802b) (DefaultImporter) -> (artifact id: '9ebab78faa6eb752afdab9aa244b7d73') in 0.000627834 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release using Guid(41e1dce1baeb648dba3c084b938206f3) (DefaultImporter) -> (artifact id: '83b2997854f936fb4da34704ac225a81') in 0.000656041 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug using Guid(143a98fae49d94e5086d054a7d84822e) (DefaultImporter) -> (artifact id: '3944609e99b3f82b7ab86f8e6d085092') in 0.000788958 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64 using Guid(2695500a9ed8f4ba9928a1011602521d) (DefaultImporter) -> (artifact id: 'bbec060c4ef6439f8316d22aea5171b8') in 0.000707917 seconds
+Start importing Assets/Wwise/API/Runtime/Handwritten/Common/Arrays using Guid(084eb64f4e69a4179b0467243b43e482) (DefaultImporter) -> (artifact id: '3e3555fbecf41393ea008cbaded2fe35') in 0.00064875 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86 using Guid(19aeb504a1dcb444c8e0fb6687de5c7d) (DefaultImporter) -> (artifact id: '064731c65be9d9d20a254fa97f3e6e40') in 0.000608 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Plugins/Mac/DSP using Guid(0ae240b687b94445b82c94efdd1703f7) (DefaultImporter) -> (artifact id: 'ea17f866906beda813b3615b579e3283') in 0.000679 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/DSP using Guid(ebf7a2a96d36d409e9d29ab1590a37fb) (DefaultImporter) -> (artifact id: '39dd4c6e94a2958a3ca1acd06475a77f') in 0.000637917 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile using Guid(6e4ccd537baeb475093a7d90c8b3ac9a) (DefaultImporter) -> (artifact id: 'dfe1d5e77887832189db6227b1ce757c') in 0.000710416 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Plugins/Windows/x86_64 using Guid(2f68680ac4da245ad8b97beb00272fe8) (DefaultImporter) -> (artifact id: 'a79f776e1cac67dc692bfc04e15e274d') in 0.000711875 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/DSP using Guid(10c5711b3d0a64cec978272b12da9b01) (DefaultImporter) -> (artifact id: 'd9eac0a01a8743ebb2c6891e417d5f5e') in 0.000662417 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/Debug using Guid(f1a273d37ea0a40f0ac53e52d2a0b09f) (DefaultImporter) -> (artifact id: '8903c7fdb523086b83d060a200ea7767') in 0.001257625 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM using Guid(029f80003c3be49fcbd4fe822aeb9532) (DefaultImporter) -> (artifact id: '2215d9035ac9585d1569d94f881e6d87') in 0.000732958 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/DSP using Guid(42c858fb4b3214642827ad37c57c816d) (DefaultImporter) -> (artifact id: '7173c955c8b9dcaa1a9475e63e32e653') in 0.000650667 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/Release using Guid(44456726b6e3a4ad2933d6fbf3d8de9b) (DefaultImporter) -> (artifact id: 'a52c585e5549933f89abbdefb697d79e') in 0.000658125 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM using Guid(f531f7583b103409e9698e49a54c627c) (DefaultImporter) -> (artifact id: '5cfc21b5ce589ab46275c43b9d6fe0d2') in 0.00065575 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM using Guid(781b8fb1807f44ae39459414cd30b269) (DefaultImporter) -> (artifact id: '8c36e1422eb75af2562dad1020a31d4b') in 0.001319208 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/Profile using Guid(b88dfcbdd2584423d97012be8be2af15) (DefaultImporter) -> (artifact id: 'd6ce7c60c3046d26f10d51ed94f6dfc5') in 0.000655375 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Plugins/Windows/x86_64/DSP using Guid(3992cdd90050c484aba38504ab06e0b1) (DefaultImporter) -> (artifact id: '39ad4d658fab08fd2051cd5b5acf15c0') in 0.000847125 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/Release using Guid(ec937bd041e614f6aa0b915156239114) (DefaultImporter) -> (artifact id: '33efa6ffe830cec4619a4dae27ddae8c') in 0.000765209 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/Profile using Guid(2fdaefd7806a44632914dc83b824e00e) (DefaultImporter) -> (artifact id: '3f28e22ef2233c7eadfb482b32b8ec03') in 0.000683083 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/Debug using Guid(6f6e2d1c1b2914370851f479b62daf8c) (DefaultImporter) -> (artifact id: 'a2f878770678f664a8cf39799636c685') in 0.000621125 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents using Guid(46a56341ac6a14c768298ca642322446) (DefaultImporter) -> (artifact id: '19fe09eb5631962f296fa82f4dc28201') in 0.000897958 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents using Guid(77db0b3aa20db4c27915cda18d1f4f7a) (DefaultImporter) -> (artifact id: '6c6185d4881795c2f10ab50e2124366b') in 0.000780833 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents using Guid(8dd5c74579b404588ac0158224485b6c) (DefaultImporter) -> (artifact id: '3fe10c7a0aedb8df045ec9349c047653') in 0.000641208 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents/Resources using Guid(d9304cea55bad46a59c90668a966045f) (DefaultImporter) -> (artifact id: 'df715f4146d9c992d3418b12845be800') in 0.000653834 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents/Resources using Guid(ab3e18f8aefeb46d9b829d20046cc42a) (DefaultImporter) -> (artifact id: 'a47e0a0f22cc80a0eacac65f9ef77588') in 0.000673083 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents/Resources using Guid(ce0b203dfaa2e4c45a30636c49d75bbc) (DefaultImporter) -> (artifact id: '212948199c665ecebe56e97574dc51d5') in 0.00064925 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/DWARF using Guid(20e43f8b475174733b2afe2245ea59ae) (DefaultImporter) -> (artifact id: '5638752c2c628cc567854b87378962a6') in 0.000658375 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/DWARF using Guid(a238d1a0c21a8421b9b662b078f1dc02) (DefaultImporter) -> (artifact id: 'bdf58a0011f6569fdaab280a78df1a8f') in 0.000716667 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/DWARF using Guid(25cd4a102956a4204a6c07f96e5b8aa2) (DefaultImporter) -> (artifact id: '2d97d8c19e8741718c17450888a43540') in 0.000684584 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations using Guid(c864f256c47134cbc8554006498c154b) (DefaultImporter) -> (artifact id: '046b4f9bd9230894e5e05a60b58ae187') in 0.000710625 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations using Guid(7a1e17bc0eaa64b96bb648b8433561db) (DefaultImporter) -> (artifact id: '015de3ef87eb3bcd56289460be2cf3ac') in 0.000721959 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations using Guid(bd4e098b533554647ad7b1e787c32da8) (DefaultImporter) -> (artifact id: '8b093255c7cfd942b2e04fef476d2e66') in 0.00080625 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/x86_64 using Guid(80b5404e3a7c347e7806a9188e6a13e4) (DefaultImporter) -> (artifact id: '9f29c0cb81c49c34c9279364ab1ac735') in 0.0006735 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/x86_64 using Guid(4401b6d07e15a48a4b2ece5f761c6670) (DefaultImporter) -> (artifact id: 'e55233e3ed111728b92cd3f4d6f7bc45') in 0.000741 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/aarch64 using Guid(c65ea0af3c6fc493b984170f27999245) (DefaultImporter) -> (artifact id: 'b15a0b7e72f36290bfd0fd8bffb86f11') in 0.00070775 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/x86_64 using Guid(d6d41d60c4f6a4ba3b46089648230857) (DefaultImporter) -> (artifact id: 'b734e2f003de805cef00c66708871e0c') in 0.000646917 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/aarch64 using Guid(aa66e6018f1c74c18b84a2f4326032fa) (DefaultImporter) -> (artifact id: 'ba422078e7191e61a5f3b09698919b31') in 0.000657334 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/aarch64 using Guid(3f7683e0634384489a305f872a41a564) (DefaultImporter) -> (artifact id: '925829d72e557f6c505379ce00689f6d') in 0.00075025 seconds
+Start importing Assets/Wwise/API/Runtime/Handwritten/WAAPI/Ak.Wwise.Api.WAAPI.asmdef using Guid(4053632893bcf4e099cdd19671522d7d) (AssemblyDefinitionImporter) -> (artifact id: '40755bc50eb5b6a785b03c4f87125e49') in 0.0011825 seconds
+Start importing Assets/Wwise/Utilities/Runtime/AK.Wwise.Unity.Runtime.Utilities.asmdef using Guid(73518be6cbbb046bbb11a703b3f04070) (AssemblyDefinitionImporter) -> (artifact id: '6d7db2dc4498be872a68b5cff6dfb4c2') in 0.001172208 seconds
+Start importing Assets/Wwise/Timeline/Editor/AK.Wwise.Unity.Timeline.Editor.asmdef using Guid(55b643856daff4463a330bf2be9d915c) (AssemblyDefinitionImporter) -> (artifact id: '6f27bbc5ae250e126e728c21d8126973') in 0.001092458 seconds
+Start importing Assets/Wwise/Timeline/Runtime/AK.Wwise.Unity.Timeline.asmdef using Guid(a6ddc9bde35d94f9da8de13e3fb9661d) (AssemblyDefinitionImporter) -> (artifact id: 'f3324f2b6442a004110b8235657a70c9') in 0.000962875 seconds
+Start importing Assets/Wwise/MonoBehaviour/Editor/AK.Wwise.Unity.MonoBehaviour.Editor.asmdef using Guid(a7338fab169e74fc7a716289505d22bc) (AssemblyDefinitionImporter) -> (artifact id: '71adbcca37bb4a0250552913284beb68') in 0.000947791 seconds
+Start importing Assets/Wwise/Tools/AddressableInstaller/Editor/AK.Wwise.Unity.AddressableInstaller.asmdef using Guid(78af820b5adbf417492aa30bf3e07c8b) (AssemblyDefinitionImporter) -> (artifact id: '34b7b2e2850aa046b62d3b17a6d2f834') in 0.000921375 seconds
+Start importing Assets/Wwise/Logging/Runtime/AK.Wwise.Unity.Logging.asmdef using Guid(ea06c90535b45417993d16f0f5f90f88) (AssemblyDefinitionImporter) -> (artifact id: 'a5a4456d173ecf22477297ddbe83877a') in 0.00104675 seconds
+Start importing Assets/Wwise/API/Editor/AK.Wwise.Unity.API.Editor.asmdef using Guid(3bbc00c3f0cc1436ba871235374cc7d1) (AssemblyDefinitionImporter) -> (artifact id: 'da65829691c0aad053261b4d85c7efc4') in 0.00088825 seconds
+Start importing Assets/Wwise/Tools/AddressableUpdater/Editor/AK.Wwise.Unity.AddressableUpdater.asmdef using Guid(fbcc6f7ed956f4bb2b095b97b446158b) (AssemblyDefinitionImporter) -> (artifact id: 'cf72c9679d3bdb6ed7229d2ceed672d7') in 0.000873583 seconds
+Start importing Assets/Wwise/API/Runtime/AK.Wwise.Unity.API.asmdef using Guid(2c4618fdd6a0b41d8bf4e40dc8516a65) (AssemblyDefinitionImporter) -> (artifact id: '1fef0b9da5ab298253dd662bbd2ebb97') in 0.00095 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/AK.Wwise.Unity.ProjectDataBase.asmdef using Guid(5d635c4bc713b4613be4ec213e6272cf) (AssemblyDefinitionImporter) -> (artifact id: 'cb76bd2bf15d6e34e04de7ac691a33c4') in 0.000918959 seconds
+Start importing Assets/Wwise/MonoBehaviour/Runtime/AK.Wwise.Unity.MonoBehaviour.asmdef using Guid(ce3c60163527f43b3966ed7af4c5d1e5) (AssemblyDefinitionImporter) -> (artifact id: 'd95f7632dd80b2a4a445fd1be1671a32') in 0.000956083 seconds
+Start importing Assets/Wwise/API/Runtime/WwiseTypes/AK.Wwise.Unity.API.WwiseTypes.asmdef using Guid(ff518e4cec0e04d01b7e770118bcea98) (AssemblyDefinitionImporter) -> (artifact id: 'b395e94e58cf85dbc9b03356f2dc4eee') in 0.000863667 seconds
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+Refreshing native plugins compatible for Editor in 8.94 ms, found 9 plugins.
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+WwiseUnity: (ERROR) Cannot find ProjectInfo.json at /Volumes/My Tardis/Unity/WwiseUnity Integration Presentation_Wwise/GeneratedSoundBanks. Ensure that the Generate JSON Metadata option is enabled in the Wwise Project Settings on the SoundBanks tab, then regenerate the SoundBanks.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+AK.Wwise.Unity.Logging.WwiseLogger:Log (AK.Wwise.Unity.Logging.LogLevel,string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:166)
+AK.Wwise.Unity.Logging.WwiseLogger:Error (string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:62)
+Wwise.API.Editor.SoundBankDirectoryWatcher.Common.AkSoundBankDirectoryWatcher/<InitProjectDB>d__17:MoveNext () (at Assets/Wwise/API/Editor/AkSoundBankDirectoryWatcher.cs:112)
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder:Start<Wwise.API.Editor.SoundBankDirectoryWatcher.Common.AkSoundBankDirectoryWatcher/<InitProjectDB>d__17> (Wwise.API.Editor.SoundBankDirectoryWatcher.Common.AkSoundBankDirectoryWatcher/<InitProjectDB>d__17&)
+Wwise.API.Editor.SoundBankDirectoryWatcher.Common.AkSoundBankDirectoryWatcher:InitProjectDB (string,string,System.DateTime)
+Wwise.API.Editor.SoundBankDirectoryWatcher.Common.AkSoundBankDirectoryWatcher/<>c__DisplayClass15_0:<Execute>b__0 () (at Assets/Wwise/API/Editor/AkSoundBankDirectoryWatcher.cs:86)
+System.Threading.Tasks.Task`1<System.Threading.Tasks.Task>:InnerInvoke ()
+System.Threading.Tasks.Task:Execute ()
+System.Threading.Tasks.Task:ExecutionContextCallback (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.Tasks.Task:ExecuteWithThreadLocal (System.Threading.Tasks.Task&)
+System.Threading.Tasks.Task:ExecuteEntry (bool)
+System.Threading.Tasks.Task:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem ()
+System.Threading.ThreadPoolWorkQueue:Dispatch ()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: Assets/Wwise/Logging/Runtime/WwiseLogger.cs Line: 62)
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+Packages.Rider.Editor.Util.FileSystemUtil:GetFinalPathName (string) (at ./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/Util/FileSystemUtil.cs:20)
+Packages.Rider.Editor.RiderScriptEditor:GetEditorRealPath (string) (at ./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/RiderScriptEditor.cs:81)
+Packages.Rider.Editor.RiderScriptEditor:InitializeInternal (string) (at ./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/RiderScriptEditor.cs:224)
+Packages.Rider.Editor.RiderScriptEditor:.cctor () (at ./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/RiderScriptEditor.cs:36)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[]) (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:124)
+
+[./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/Util/FileSystemUtil.cs line 20]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+Packages.Rider.Editor.Util.FileSystemUtil:GetFinalPathName (string) (at ./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/Util/FileSystemUtil.cs:20)
+Packages.Rider.Editor.RiderScriptEditor:GetEditorRealPath (string) (at ./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/RiderScriptEditor.cs:81)
+Packages.Rider.Editor.RiderScriptEditor:InitializeInternal (string) (at ./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/RiderScriptEditor.cs:224)
+Packages.Rider.Editor.RiderScriptEditor:.cctor () (at ./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/RiderScriptEditor.cs:36)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[]) (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:124)
+
+[./Library/PackageCache/com.unity.ide.rider@1f60b3138684/Rider/Editor/Util/FileSystemUtil.cs line 20]
+
+Refreshing native plugins compatible for Editor in 1.92 ms, found 9 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.758 seconds
+Domain Reload Profiling: 1434ms
+	BeginReloadAssembly (263ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (160ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (16ms)
+	LoadAllAssembliesAndSetupDomain (351ms)
+		LoadAssemblies (238ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (175ms)
+			TypeCache.Refresh (140ms)
+				TypeCache.ScanAssembly (130ms)
+			BuildScriptInfoCaches (29ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (758ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (666ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (141ms)
+			ProcessInitializeOnLoadAttributes (423ms)
+			ProcessInitializeOnLoadMethodAttributes (77ms)
+			AfterProcessingInitializeOnLoad (1ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
+Start importing Assets/Wwise/Resources using Guid(fcb9e3608db95446393477eaa3284fdf) (DefaultImporter) -> (artifact id: 'c9f1e6a492fa9e020f7805a8539da218') in 0.000903916 seconds
+Start importing Assets/StreamingAssets/desc.txt using Guid(325a7d51f2aed483d9d74e60e333de26) (DefaultImporter) -> (artifact id: '91c2874dd8b2b933c7e2966e406f7084') in 0.598802583 seconds
+Start importing Assets/Wwise/Tools/WwiseIDConverter.py using Guid(ec5e9f5bf43b8436e899fa43aa797d6d) (DefaultImporter) -> (artifact id: '0bbd2de625536dcf61149157a24b9719') in 0.143732708 seconds
+Start importing Assets/Wwise/Documentation/Windows/ja/WwiseUnityIntegrationHelp_ja.chm using Guid(43c1ca34a85384ba9a7faaf1a4666608) (DefaultImporter) -> (artifact id: '7140fac791624e5115db5f2b1f3de21f') in 0.371529917 seconds
+Start importing Assets/Wwise/Documentation/AppleCommon/ko/WwiseUnityIntegrationHelp_Mac_ko.chm using Guid(155c87ab3a2c24e93acb7f5d3cd63599) (DefaultImporter) -> (artifact id: '9b09457f18a83c770d5ec2b2a95b2088') in 0.001507958 seconds
+Start importing Assets/Wwise/Documentation/AppleCommon/zh/WwiseUnityIntegrationHelp_Mac_zh.chm using Guid(e67963d774c064b3e85fc80418de495e) (DefaultImporter) -> (artifact id: '235864ff21732b8c2244b7df48ed313f') in 0.000990416 seconds
+Start importing Assets/Wwise/Documentation/AppleCommon/ja/WwiseUnityIntegrationHelp_Mac_ja.chm using Guid(67b5d4996b2f84a2b93328a75eee6615) (DefaultImporter) -> (artifact id: 'b91c72eafc564df1ad586f567fb3cfdc') in 0.000903625 seconds
+Start importing Assets/Wwise/Documentation/Windows/ko/WwiseUnityIntegrationHelp_ko.chm using Guid(faae89521e42f484c8c77ce6b79b153d) (DefaultImporter) -> (artifact id: '945a2fa825721ec0b3cdcc8d36a1b512') in 0.0008805 seconds
+Start importing Assets/Wwise/Documentation/Windows/en/WwiseUnityIntegrationHelp_en.chm using Guid(6d9250494b5644c2badfcb0a0d2994ad) (DefaultImporter) -> (artifact id: '6c33e72bf6ac67b6597dabb62d839825') in 0.000872417 seconds
+Start importing Assets/Wwise/Documentation/Windows/zh/WwiseUnityIntegrationHelp_zh.chm using Guid(8e5bba14816e94c87b630a43986a0144) (DefaultImporter) -> (artifact id: '2f7efa99ff4771dbdb12971529938a5d') in 0.000866708 seconds
+Start importing Assets/Wwise/Documentation/AppleCommon/en/WwiseUnityIntegrationHelp_Mac_en.chm using Guid(2fbb87ba2c63a416d9eace5fca8fd97c) (DefaultImporter) -> (artifact id: '848b9369a53bb78fd7e9b254c72f7140') in 0.000858667 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/DSP/AkMotion.pdb using Guid(1081cd8afd67f4e83a0fec45aadc823d) (DefaultImporter) -> (artifact id: 'c0cd50912ebdbc19db3bef856ef9ebc0') in 0.02307175 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/DSP/Auro.pdb using Guid(c1a9c3c13ab5442e8bd0192f315240fb) (DefaultImporter) -> (artifact id: '5fc92c082835a1f59b181a341b054ec5') in 0.001121791 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/DSP/iZotope.pdb using Guid(6221f33125b384135836eb2105db2696) (DefaultImporter) -> (artifact id: '9442db8c33585c66514847fd76e908cd') in 0.0009075 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/Debug/AkUnitySoundEngine.pdb using Guid(e21562d986554426c8efbf656dca85e3) (DefaultImporter) -> (artifact id: 'f7c67c5aa9356c171df790ec903675f5') in 0.000971917 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/DSP/Auro.pdb using Guid(93f0b9abc3cc94562b85774a312beb1e) (DefaultImporter) -> (artifact id: '933da4dce6475b038cee229e02c138cb') in 0.000888041 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/DSP/AkConvolutionReverb.pdb using Guid(b4e35c7969fb442b6b6403eba7c57304) (DefaultImporter) -> (artifact id: 'cc52ff40ca5eac926d13cfa8bf7cdaed') in 0.000887166 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/Profile/AkUnitySoundEngine.pdb using Guid(35ed5fc471bb9415a9f8f02f593c9fa2) (DefaultImporter) -> (artifact id: '8f8c4bf2f7f68e645d975d78a6be65a9') in 0.000915792 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/DSP/AkSoundEngineDLL.pdb using Guid(4763e5879ef3945b1a4b1bea58de4005) (DefaultImporter) -> (artifact id: '2c75dc7976d0d6a191815a6c9ef5aa2b') in 0.000846542 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/Profile/AkUnitySoundEngine.pdb using Guid(082467dd5afc646369dfd9f41e8a5bd5) (DefaultImporter) -> (artifact id: '1af3449c8de35a19b9180fc603e68c12') in 0.000893458 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/DSP/AkSoundEngineDLL.pdb using Guid(78b0616b3b6f246e88241011024bfe37) (DefaultImporter) -> (artifact id: 'e1cc6695c054fa788f416405362f6ab5') in 0.000899917 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/DSP/AkSoundSeedGrain.pdb using Guid(d82a802789be34ec99ca4a42e4a5dfbc) (DefaultImporter) -> (artifact id: '5a00018f704b5ec2ac83721e1f8d34ea') in 0.001487083 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/DSP/iZotope.pdb using Guid(5aac63bb378fe42ecb26ff4f620da4a9) (DefaultImporter) -> (artifact id: '2b627d181c86b9aecf0ce50d47de26f1') in 0.000875375 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/Debug/AkUnitySoundEngine.pdb using Guid(aaa292d2c32d34531874f1005d734ac2) (DefaultImporter) -> (artifact id: 'db5599bfdcf0603742f07a865db27af2') in 0.000858 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/Release/AkUnitySoundEngine.pdb using Guid(8b4abc532ece44b2da2346f9e94205ff) (DefaultImporter) -> (artifact id: '9779f4ab87fe147b98f68e0d9f2f3df4') in 0.000867625 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/DSP/AkMotion.pdb using Guid(0c165f857fdbd47ce8affbb5e74aa9e4) (DefaultImporter) -> (artifact id: 'aeddc7d7a29377f1dabbd81ef391f0c6') in 0.000880917 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/Release/AkUnitySoundEngine.pdb using Guid(0de62288098b449d0828ae00b6a2244d) (DefaultImporter) -> (artifact id: '1ed4625448fe0cc41c93e9951fb65b4d') in 0.000832709 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/DSP/AkSoundSeedGrain.pdb using Guid(9db33cbabd3fc4e2f8f555d63c6becc9) (DefaultImporter) -> (artifact id: 'c709d421d23aa7dd4fc3e063946483bc') in 0.000865834 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/DSP/AkConvolutionReverb.pdb using Guid(1e418b575c12d4eac9dda925bb6a7ecd) (DefaultImporter) -> (artifact id: '3c930c0735095f84ad63a8b705c033af') in 0.000843667 seconds
+Start importing Assets/Wwise/ProjectDatabase/Runtime/Plugins/Windows/x86_64/DSP/WwiseProjectDatabase.pdb using Guid(8e77a0a19ff9c4db9b851e9b81fc43a3) (DefaultImporter) -> (artifact id: 'b948bf5986c9feb233750822ad9f31a9') in 0.000872667 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/DSP/AkSoundSeedAir.pdb using Guid(ce94da3d1c5fd466695f26e19e8d17ca) (DefaultImporter) -> (artifact id: '6eff1659418d62c7490a2082c5bd86b4') in 0.000947958 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/DSP/McDSP.pdb using Guid(dee9f9567a9cd439f95fb0e6d0df24b2) (DefaultImporter) -> (artifact id: '9bac8e674863f9d0ff6dbb3766a2ab96') in 0.0008625 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86/DSP/McDSP.pdb using Guid(fed776f0a317f426bba8e761b5f53e69) (DefaultImporter) -> (artifact id: '6a51ff914d968f0cbe7c57358084b0a7') in 0.000957584 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Windows/x86_64/DSP/AkSoundSeedAir.pdb using Guid(5fe20f7b498f342a6b3ec174e4b9898c) (DefaultImporter) -> (artifact id: '3c86582a0cddfb2cf914039754ab0705') in 0.000895417 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents/Info.plist using Guid(e4070dd4033094c30a15050bbb9cd679) (DefaultImporter) -> (artifact id: 'eaaf5d5557f3f5845e99677862703601') in 0.138310833 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents/Info.plist using Guid(be3a9a1241cb74fba96cb1f2912ad8b8) (DefaultImporter) -> (artifact id: '4475013a98c3cbb2cc08f0622717bed1') in 0.002976833 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents/Info.plist using Guid(cf0a07f1ce16a4ee4b5c84ee0414c7d8) (DefaultImporter) -> (artifact id: 'c29be7392549b63bdcc87ee6c376f434') in 0.000928125 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/DWARF/AkUnitySoundEngine using Guid(e12342948b54c44509b7f5264f57bc6a) (DefaultImporter) -> (artifact id: 'f908fd18dda98fb29d00b1022f92cea5') in 0.000867667 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/DWARF/AkUnitySoundEngine using Guid(a225dbbe7fab04967916e061fec417a0) (DefaultImporter) -> (artifact id: '46ee2855fe3223d03f56f545fd30d36b') in 0.000848709 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/DWARF/AkUnitySoundEngine using Guid(4cf6594fe59ec4090856c3391c5ed716) (DefaultImporter) -> (artifact id: '17960d3c06b31f8908be8f7dd63ecc97') in 0.000845417 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/x86_64/AkUnitySoundEngine.yml using Guid(00174514055b845ea984768ffb25b624) (DefaultImporter) -> (artifact id: '1e20e1c5ee3a3d8bd35602a0cfe47991') in 0.530807709 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/x86_64/AkUnitySoundEngine.yml using Guid(604c6dab280794e698a580895cc209bf) (DefaultImporter) -> (artifact id: '24518af0ac6a86ed4f992fdacd5a5b4d') in 0.001420084 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/aarch64/AkUnitySoundEngine.yml using Guid(36514672f945e44fe97930fd6cf9d857) (DefaultImporter) -> (artifact id: 'fb72144ff30a1fe2739e3ee7808cb004') in 0.000996584 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/aarch64/AkUnitySoundEngine.yml using Guid(a8d0b50c4feaa4da8bc8340dfd620e20) (DefaultImporter) -> (artifact id: 'b168b6f9f3ced95b32b490f8cd27986d') in 0.001101083 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/aarch64/AkUnitySoundEngine.yml using Guid(2a5c26b27581c4a5a9c52583782d7b19) (DefaultImporter) -> (artifact id: '76ede5bdde953bf70c3a7b3123fc465c') in 0.001065167 seconds
+Start importing Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle.dSYM/Contents/Resources/Relocations/x86_64/AkUnitySoundEngine.yml using Guid(9fcde9e09afa54110ac655ab79bc38cf) (DefaultImporter) -> (artifact id: 'ab02100b9564443e5b31e9d117d75dbb') in 0.000902708 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/auxbus_nor.png using Guid(101a9f9c506664a2eb5689fd2bb23b55) (TextureImporter) -> (artifact id: '7b778f93de4598a64420b8c70cabafe4') in 0.008939417 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/bus_nor.png using Guid(118ee956de4944d4b9b0c28448481a83) (TextureImporter) -> (artifact id: 'ea66173e44438495f1ee2536e22c4e82') in 0.001473125 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/switch_nor.png using Guid(2162e7b89638040a0a605e5e0e1fdfd2) (TextureImporter) -> (artifact id: '7f4f78f8111c6f229103c6a0a15f54b2') in 0.001408292 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/wproj.png using Guid(03daa29f5fabb450baea4a7c4e6b9b5b) (TextureImporter) -> (artifact id: '106be099697718f8a9e16c9b17e63067') in 0.001987375 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/switchgroup_nor.png using Guid(c64e46bfc19ce4f549dce888a4bc1ce8) (TextureImporter) -> (artifact id: '6a948288ea673c73193d73e99829692d') in 0.001528667 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/acoustictexture_nor.png using Guid(e6f5e68cbda0a4818ba26cb5a5da58a0) (TextureImporter) -> (artifact id: '25753cce3ae7382829db2a1bc536c622') in 0.001407208 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/workunit_nor.png using Guid(87f60d7cfce1d4f0aa8485f9e6c2c4b5) (TextureImporter) -> (artifact id: 'e7d0e50d9c4cf983f077f7eb2466f472') in 0.00143825 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/folder_nor.png using Guid(19d2e6839b8e64efea24ce2e06242dca) (TextureImporter) -> (artifact id: '8e8fd9c261ef1d99eb0570cc0e2e2168') in 0.001377792 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/soundbank_nor.png using Guid(59e1a450961184f06b6470812b2cae29) (TextureImporter) -> (artifact id: 'a6c0d175e9477216b55d41faf969f453') in 0.001340292 seconds
+Start importing Assets/Wwise/Gizmos/wwise_white_on_gray.png using Guid(a9a2b0370068e4bd8b7ff2842f06d2bc) (TextureImporter) -> (artifact id: '75b697e9564d82f3fae643ddbd0a3b9f') in 0.00178475 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/stategroup_nor.png using Guid(b923c252ed7844293b31061843a4d111) (TextureImporter) -> (artifact id: 'b072a63d4470dc312cc7af6ca3c3a68b') in 0.001359333 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/blank.png using Guid(0aff2349b08544062b62682d01d3bfba) (TextureImporter) -> (artifact id: '98811fcf2e63bb14f799a24a832fa8da') in 0.00130825 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/state_nor.png using Guid(1bf2061a357a6448aa6d902ef7a8653e) (TextureImporter) -> (artifact id: '4f9abdc87366c941f17126620a418187') in 0.001320916 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/gameparameter_nor.png using Guid(9b7890f94ebfa494fb2109720e9cf755) (TextureImporter) -> (artifact id: '83627760ee811a13a0d4e13b871487fa') in 0.001984375 seconds
+Start importing Assets/Wwise/Gizmos/WwiseAudioSpeaker.png using Guid(3d18ec2c5732e4b22974d6fd65ca25a3) (TextureImporter) -> (artifact id: '2f0d5e056f00abf1258c053b83dff8d7') in 0.001298875 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/trigger_nor.png using Guid(3e1b5e5d1906c41fd9c324794092905a) (TextureImporter) -> (artifact id: 'e363f529d466aebfb7cb0bddf4034b42') in 0.001252625 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/event_nor.png using Guid(9ee6eb6b8dbe941888ec81dd00a180fa) (TextureImporter) -> (artifact id: '9e7dbb8c2734a0eec3f2740e009de3fb') in 0.001293209 seconds
+Start importing Assets/Wwise/API/Editor/WwiseWindows/TreeViewIcons/physical_folder_nor.png using Guid(deb28eab2e9cd4ee1b855af402240b43) (TextureImporter) -> (artifact id: 'c918eef9ceff2b0f915bff6702f25059') in 0.00130575 seconds
+Start importing Assets/Wwise/Resources/WwiseLoggerSettings.asset using Guid(09d42d6b8b55342b5aa860d63cb74a7f) (NativeFormatImporter) -> (artifact id: 'f52a6b4ea7f7ae27b379f21031f1e08d') in 0.000458541 seconds
+Start importing Assets/Wwise/API/README.md using Guid(10dd4ce60c71441dd9036e174e56f72c) (TextScriptImporter) -> (artifact id: '91545ab59b10597b1d884ba6276ff59f') in 0.001305291 seconds
+Start importing Assets/Wwise/API/CHANGELOG.md using Guid(20a4b899f9bd24495965e618f176c118) (TextScriptImporter) -> (artifact id: 'a04c08d4a1981ce2dfc2624a4f5be278') in 0.0010015 seconds
+Start importing Assets/Wwise/MonoBehaviour/README.md using Guid(c01d86375a90f486895e0c2c2e2d0fd8) (TextScriptImporter) -> (artifact id: '2558f2e01dfb1fcae0905db38a01fba2') in 0.000987541 seconds
+Start importing Assets/Wwise/Version.txt using Guid(521f845e006e546efb6a4b1a796c3470) (TextScriptImporter) -> (artifact id: '347077c6338fb6b5f0280abc1d6f8d42') in 0.002116833 seconds
+Start importing Assets/Wwise/Timeline/LICENSE.md using Guid(c2b68fca4046a454cbb11b2f2c965567) (TextScriptImporter) -> (artifact id: 'a7c1762fa5ba7def391a46ce7f867978') in 0.000905458 seconds
+Start importing Assets/Wwise/MonoBehaviour/package.json using Guid(17cd966aa40e94513a1ddac96457041d) (TextScriptImporter) -> (artifact id: 'a994d8596e2a111de189d0658b188038') in 0.001113125 seconds
+Start importing Assets/Wwise/Timeline/README.md using Guid(67b21cf474b32477ab340b6bd75c6e92) (TextScriptImporter) -> (artifact id: 'c3767fc99d618e7554ec11416b5549b5') in 0.000971208 seconds
+Start importing Assets/Wwise/API/LICENSE.md using Guid(d7e1823d3a9ad4eb3b48181cbc050850) (TextScriptImporter) -> (artifact id: '03a0bb1abb1593356a1ce2e87fab50cf') in 0.001102792 seconds
+Start importing Assets/WwiseSettings.xml using Guid(899fce4fc5f844c43b9ff7a4b15e09e8) (TextScriptImporter) -> (artifact id: '2aaecb351dc7e97d873912394c6d5e8b') in 0.000902375 seconds
+Start importing Assets/Wwise/API/package.json using Guid(99661a148702c47b695a4bb017d2b833) (TextScriptImporter) -> (artifact id: '4a762b809ed5e2f679c4cf12a3ae92e2') in 0.000877125 seconds
+Start importing Assets/Wwise/Timeline/CHANGELOG.md using Guid(f9e258c52222c46ad9eb73030a5baabb) (TextScriptImporter) -> (artifact id: '6c4f31fca7e12d91ec6c2d57c17290cb') in 0.000888542 seconds
+Start importing Assets/Wwise/Timeline/package.json using Guid(2a34743f0c11c4449be01ed9553fa4c3) (TextScriptImporter) -> (artifact id: 'c27fab41639030a5551ba2c748fbb521') in 0.001372834 seconds
+Start importing Assets/Wwise/MonoBehaviour/LICENSE.md using Guid(3d839560fef654dae96cbf71a39a2f8e) (TextScriptImporter) -> (artifact id: '68c8f2b9e5837343cd67ae49f5703468') in 0.000996833 seconds
+Start importing Assets/Wwise/MonoBehaviour/CHANGELOG.md using Guid(6fdc4b4c2ed9b4f4a929352ac7dabf77) (TextScriptImporter) -> (artifact id: '0a2885c5fc6042082669a72cfe6cdc5c') in 0.000913041 seconds
+WwiseUnity: (LOG) Plugins successfully activated for Profile in Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+AK.Wwise.Unity.Logging.WwiseLogger:Log (AK.Wwise.Unity.Logging.LogLevel,string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:172)
+AK.Wwise.Unity.Logging.WwiseLogger:Log (string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:80)
+AkPluginActivator:ActivatePluginsForEditor () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:285)
+AkPluginActivator:OnPostprocessAllAssets (string[],string[],string[],string[],bool) (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:40)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.AssetPostprocessingInternal:InvokeMethod (System.Reflection.MethodInfo,object[]) (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPostprocessor.cs:1168)
+UnityEditor.AssetPostprocessingInternal:PostprocessAllAssets (string[],string[],string[],string[],string[],bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPostprocessor.cs:395)
+
+(Filename: Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs Line: 285)
+
+WwiseUnity: (LOG) Created new AkWwiseProjectData asset
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+AK.Wwise.Unity.Logging.WwiseLogger:Log (AK.Wwise.Unity.Logging.LogLevel,string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:172)
+AK.Wwise.Unity.Logging.WwiseLogger:Log (string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:80)
+AkWwiseProjectInfo:CreateWwiseProjectData () (at Assets/Wwise/API/Editor/WwiseWindows/AkWwiseProjectInfo.cs:122)
+AkWwiseProjectInfo:GetData () (at Assets/Wwise/API/Editor/WwiseWindows/AkWwiseProjectInfo.cs:100)
+AkWwiseWWUBuilder:GatherModifiedFiles () (at Assets/Wwise/API/Editor/WwiseWindows/AkWwiseWWUBuilder.cs:451)
+AkWwiseWWUBuilder:InitializeWwiseProjectData () (at Assets/Wwise/API/Editor/WwiseWindows/AkWwiseWWUBuilder.cs:124)
+AkWwiseWWUBuilder:OnPostprocessAllAssets (string[],string[],string[],string[],bool) (at Assets/Wwise/API/Editor/WwiseWindows/AkWwiseWWUBuilder.cs:50)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.AssetPostprocessingInternal:InvokeMethod (System.Reflection.MethodInfo,object[]) (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPostprocessor.cs:1168)
+UnityEditor.AssetPostprocessingInternal:PostprocessAllAssets (string[],string[],string[],string[],string[],bool) (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPostprocessor.cs:395)
+
+(Filename: Assets/Wwise/API/Editor/WwiseWindows/AkWwiseProjectInfo.cs Line: 122)
+
+Start importing Assets/Wwise/Editor/ProjectData/AkWwiseProjectData.asset using Guid(74c8bd9c96b0b4bca98ec6873bf84dcd) (NativeFormatImporter) -> (artifact id: '96330629dc3d94ddecf9eba026f6b396') in 0.000744291 seconds
+DisplayProgressbar: Populating Wwise Picker
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+Refreshing native plugins compatible for Editor in 1.97 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0aee1d43a130e4a65a570d63e9733fbb): Total: 11.171 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=207 (actual=207, local cache=0, cache server=0)
+		Asset DB Process Time: managed=7 ms, native=4090 ms
+		Asset DB Callback time: managed=292 ms, native=1437 ms
+		Scripting: domain reloads=1, domain reload time=676 ms, compile time=4639 ms, other=27 ms
+		Project Asset Count: scripts=879, non-scripts=952
+		Asset File Changes: new=558, changed=558, moved=0, deleted=0
+		Scan Filter Count: 5
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 1406.745ms
+	ApplyChangesToAssetFolders: 0.450ms
+	Scan: 1096.689ms
+	OnSourceAssetsModified: 3.245ms
+	CategorizeAssetsWithTransientArtifact: 49.300ms
+	ProcessAssetsWithTransientArtifactChanges: 30.283ms
+	CategorizeAssets: 17.537ms
+	ImportOutOfDateAssets: 2817.890ms (-3863.644ms without children)
+		ImportManagerImport: 2041.472ms (6.062ms without children)
+			ImportInProcess: 2034.612ms
+			UpdateCategorizedAssets: 0.798ms
+		CompileScripts: 4638.744ms
+		ReloadNativeAssets: 0.013ms
+		UnloadImportedAssets: 0.240ms
+		ReloadImportedAssets: 0.007ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.529ms
+		InitializingProgressBar: 0.005ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.524ms
+	PostProcessAllAssets: 378.261ms
+	Hotreload: 3.809ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.138ms
+	UnloadStreamsBegin: 0.755ms
+	PersistCurrentRevisions: 0.360ms
+	UnloadStreamsEnd: 0.059ms
+	GenerateScriptTypeHashes: 0.942ms
+	Untracked: 5365.508ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 0.135ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Wwise Integration Presentation
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4251 unused Assets / (2.8 MB). Loaded Objects now: 4829.
+Memory consumption went from 179.3 MB to 176.4 MB.
+Total: 7.283042 ms (FindLiveObjects: 0.197250 ms CreateObjectMapping: 0.109292 ms MarkObjects: 5.705875 ms  DeleteObjects: 1.270083 ms)
+
+WwiseUnity: Running install setup...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:69)
+
+(Filename: Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs Line: 69)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (48.0 KB). Loaded Objects now: 4841.
+Memory consumption went from 174.6 MB to 174.6 MB.
+Total: 5.679917 ms (FindLiveObjects: 0.095791 ms CreateObjectMapping: 0.054000 ms MarkObjects: 5.513417 ms  DeleteObjects: 0.016375 ms)
+
+WwiseUnity: Deactivating all plugins...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:553)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+(Filename: Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs Line: 553)
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.37 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.17 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.46 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=bd8bd050fbdc04ce78e29eb214ff1340): Total: 0.080 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.21 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.93 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5f59f2674ea954ca2bc43373d981bf54): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.16 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.69 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=80741b85af13742038cd5b9a164dacce): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.04 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.04 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=a060f281a6a184fe789b1ad620764653): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.04 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.48 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=20a0dc63fc7b345ca8f7e8fca3cd81ac): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Debug/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.97 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.97 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.50 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=12f5b05acd22946439ed689a9d8314c8): Total: 0.013 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.06 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.74 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5e9fe06ddaf1641349e3d2bea5d1e739): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.25 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.90 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b581019617b80493b8a9845865d51fbd): Total: 0.067 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.15 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.51 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7f58972a2bf5243a19c550b97a9f7943): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.00 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.94 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.78 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b1f2ffe8c008649bca8a7ee69c407d0c): Total: 0.071 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.07 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.72 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1159e000a57064c1bb7f1ccbd0c9e398): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.89 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.70 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ef783656e3a074f1db8a6e12eaf17606): Total: 0.067 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.89 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.51 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=92457b395c6e1496185e785e4225f3c1): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.08 ms, found 9 plugins.
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 1.93 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3f14251fc9abc40d3851aae2890e7b21): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Multiple plugins with the same name 'akunitysoundengine' (found at 'Assets/Wwise/API/Runtime/Plugins/Mac/Profile/AkUnitySoundEngine.bundle' and 'Assets/Wwise/API/Runtime/Plugins/Mac/Release/AkUnitySoundEngine.bundle'). That means one or more plugins are set to be compatible with Editor. Only one plugin at the time can be used by Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string) (at /Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs:303)
+UnityEditor.AssetImporter:SaveAndReimport () (at /Users/bokken/build/output/unity/unity/Editor/Mono/AssetPipeline/AssetImporter.bindings.cs:115)
+AkPluginActivator:DeactivateAllPlugins () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:303)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:554)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+[/Users/bokken/build/output/unity/unity/Modules/AssetDatabase/Editor/ScriptBindings/AssetDatabase.bindings.cs line 303]
+
+Refreshing native plugins compatible for Editor in 2.14 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 2.11 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 2.49 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e5c5ea8e3fe124a1abca76d739905dc4): Total: 0.016 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 2.01 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.55 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5e934f5de34a94305b3f6d588bddb95e): Total: 0.067 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.81 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.56 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d5daa5f07e2d04d85b766b2797c9beb1): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.79 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.57 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d83dffc21623148ec918edd6941fefa2): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.87 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.71 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2b73b0a6532c34a6b894168cf5b66888): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.94 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.73 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8234c2bd6b95b4959ace5a93de5f9c1a): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.79 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.81 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=12fc6e2712fe54c639fd7eac45323332): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.79 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.53 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=22171c374d95e4f9e8b01afe2b3fbeac): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.81 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.76 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.52 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6de1360971c5d4c21a952b87bc6f4e22): Total: 0.070 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.77 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.50 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=a7148e357d5564e6e917d6df6d578027): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.79 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.82 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.33 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d711778c6acff4cdda95c242780402fd): Total: 0.013 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.76 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.58 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=f367cf5f8e1fa4d988053ce92abf0528): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.80 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.51 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1025e3adc3b60471499faedc583408fe): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.84 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.33 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=62e0f55b8e1364fd2a7588286404fd0f): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.77 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.50 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=cc413111e42d94894870f0686a6f7045): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.77 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.77 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.48 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=83ff7d1ba1286450eb75921ffccca514): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.74 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.49 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9351a2e7313a14e4fa0a5ea2d8c31f5f): Total: 0.065 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.74 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.49 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fb685464765db48e6b3848dd1f82bfe4): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Refreshing native plugins compatible for Editor in 1.74 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 1.48 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1e58656c4254844a596c0d50ae99c8cc): Total: 0.065 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Wwise/ScriptableObjects using Guid(f9b082f2caffa42ab8df0801b51816c5) (DefaultImporter) -> (artifact id: 'd6580fd619128b174b6df9ee1d4af769') in 0.000738958 seconds
+Refreshing native plugins compatible for Editor in 2.25 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=69ba12ffdf40d435e87565d9db61336c): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Wwise/ScriptableObjects/AkWwiseInitializationSettings.asset using Guid(c9348c1aec59345fcaa6b7be8667f3f1) (NativeFormatImporter) -> (artifact id: 'a2d5bdc68d2d0ed75053cd26fd6f2e46') in 0.000709792 seconds
+Refreshing native plugins compatible for Editor in 1.85 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=77b3f54c1f9a04e11bd405f7ee2b714f): Total: 0.008 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+WwiseUnity: (LOG) Sound engine will not be initialized in batch/nographics mode. To override, specify -wwiseEnableWithNoGraphics
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+AK.Wwise.Unity.Logging.WwiseLogger:Log (AK.Wwise.Unity.Logging.LogLevel,string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:172)
+AK.Wwise.Unity.Logging.WwiseLogger:Log (string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:80)
+AkSoundEngineController:Init (AkInitializer) (at Assets/Wwise/MonoBehaviour/Runtime/AkSoundEngineController.cs:118)
+AkInitializer:OnEnable () (at Assets/Wwise/MonoBehaviour/Runtime/AkInitializer.cs:170)
+UnityEditor.Undo:AddComponent (UnityEngine.GameObject,System.Type)
+UnityEditor.Undo:AddComponent<AkInitializer> (UnityEngine.GameObject) (at /Users/bokken/build/output/unity/unity/Editor/Mono/Undo/Undo.bindings.cs:166)
+WwiseSetupWizard:CreateWwiseGlobalObject () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:685)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:570)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+(Filename: Assets/Wwise/MonoBehaviour/Runtime/AkSoundEngineController.cs Line: 118)
+
+WwiseUnity: Updating PluginActivator...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:581)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+(Filename: Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs Line: 581)
+
+WwiseUnity: Activating plugins for editor...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:583)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+(Filename: Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs Line: 583)
+
+Asset Pipeline Refresh (id=59d774313ae9347efa8fbad02103423a): Total: 0.001 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+WwiseUnity: (LOG) Plugins successfully activated for Profile in Editor.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+AK.Wwise.Unity.Logging.WwiseLogger:Log (AK.Wwise.Unity.Logging.LogLevel,string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:172)
+AK.Wwise.Unity.Logging.WwiseLogger:Log (string) (at Assets/Wwise/Logging/Runtime/WwiseLogger.cs:80)
+AkPluginActivator:ActivatePluginsForEditor () (at Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs:285)
+WwiseSetupWizard:Setup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:584)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:71)
+
+(Filename: Assets/Wwise/API/Editor/PluginActivator/Common/AkPluginActivator.cs Line: 285)
+
+Refreshing native plugins compatible for Editor in 1.95 ms, found 9 plugins.
+Start importing Assets/StreamingAssets/Audio using Guid(c45ded573381d40e8ac1f9dbfaa0a2d4) (DefaultImporter) -> (artifact id: 'ec336f6e0ad16a2b742c73b388d58ee7') in 0.000799833 seconds
+Start importing Assets/StreamingAssets/Audio/GeneratedSoundBanks using Guid(c88f648d3fc0646389a45fe41ccea91e) (DefaultImporter) -> (artifact id: '1bbb31c62f38323186a90ddf0a660046') in 0.000417958 seconds
+Refreshing native plugins compatible for Editor in 1.48 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b353f425e9b7c437da60d648756976e0): Total: 0.062 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: Define symbols changed
+[ScriptCompilation] Requested script compilation because: Define symbols changed
+[ScriptCompilation] Requested script compilation because: Define symbols changed
+WwiseUnity: Refreshing asset database.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:73)
+
+(Filename: Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs Line: 73)
+
+Asset Pipeline Refresh (id=33070d999025c426ca6f5b340847b7d2): Total: 0.049 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+WwiseUnity: End of setup, exiting Unity.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+WwiseSetupWizard:RunSetup () (at Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs:77)
+
+(Filename: Assets/Wwise/MonoBehaviour/Editor/WwiseSetupWizard/AkWwiseSetupWizard.cs Line: 77)
+
+Batchmode quit successfully invoked - shutting down!
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) (LibraryAssetImporter) -> (artifact id: '60494f9177a214d7a3fd4c0cff148019') in 0.001653667 seconds
+Start importing ProjectSettings/AudioManager.asset using Guid(00000000000000006000000000000000) (LibraryAssetImporter) -> (artifact id: '191830124f17e238a7f86bb92cbd7fac') in 0.000377875 seconds
+Start importing Assets/Wwise/Editor/ProjectData/AkWwiseProjectData.asset using Guid(74c8bd9c96b0b4bca98ec6873bf84dcd) (NativeFormatImporter) -> (artifact id: 'b33a0d5c946a53bb3f0ab4b705670a78') in 0.000546666 seconds
+Refreshing native plugins compatible for Editor in 1.90 ms, found 9 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=07d08f62f933445089c7ef9a967aee6e): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Thread 0x324787000 may have been prematurely finalized
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-mahshad-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-mahshad channel disconnected successfully.
+Thread 0x17e65f000 may have been prematurely finalized
+Thread 0x17e5d3000 may have been prematurely finalized
+AcceleratorClientConnectionCallback - disconnected - :0
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+Cleanup mono
+debugger-agent: Unable to listen on 43
+Exiting batchmode successfully now!
+[Package Manager] Server process was shutdown

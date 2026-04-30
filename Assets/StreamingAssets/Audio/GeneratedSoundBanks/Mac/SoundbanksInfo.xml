@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Mac" BasePlatform="Mac" SchemaVersion="16" SoundBankVersion="154">
+	<RootPaths>
+		<ProjectRoot>../../../../../../WwiseUnity Integration Presentation_Wwise</ProjectRoot>
+		<SourceFilesRoot>../../../../../../WwiseUnity Integration Presentation_Wwise/.cache</SourceFilesRoot>
+		<SoundBanksRoot>.</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>../../../../../../WwiseUnity Integration Presentation_Wwise/GeneratedSoundBanks/Mac</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Type="User" GUID="{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}" Language="SFX" Hash="{0B731F4D-6BFF-CAC3-3597-7E359F2A2023}">
+			<ObjectPath>Init</ObjectPath>
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<Plugins>
+				<AudioDevices>
+					<Plugin Id="2317455096" Name="No_Output" ObjectPath="\Audio Devices\Default Work Unit\No_Output" GUID="{9AF23F05-D993-47C1-A55D-34E58A70C966}" LibName="No Output" LibId="11862023"/>
+					<Plugin Id="3859886410" Name="System" ObjectPath="\Audio Devices\Default Work Unit\System" GUID="{E90976CB-D5BC-4B28-942D-B36E18E9BE71}" LibName="System" LibId="11403271"/>
+				</AudioDevices>
+			</Plugins>
+			<Busses>
+				<Bus Id="3803692087" Name="Master Audio Bus" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus" GUID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
+			</Busses>
+			<GameParameters>
+				<GameParameter Id="1493153371" Name="PlayerSpeed" ObjectPath="\Game Parameters\Default Work Unit\PlayerSpeed" GUID="{1D4D9E81-57CD-47A7-97C1-A8E19DF914B6}"/>
+				<GameParameter Id="2801359654" Name="PitchParameter" ObjectPath="\Game Parameters\Default Work Unit\PitchParameter" GUID="{A770513C-C6A5-463A-8075-F1466AE33930}"/>
+			</GameParameters>
+		</SoundBank>
+		<SoundBank Id="3161908922" Type="User" GUID="{27BEE49D-F8D4-46A1-803B-C945757ADB05}" Language="English(US)" Hash="{0FF995E9-341E-88D6-5D55-8C9168F0CEBE}">
+			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
+			<ShortName>Main</ShortName>
+			<Path>English(US)/Main.bnk</Path>
+			<Media>
+				<File Id="266850583" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Town Theme 85bpm [v1].wav</ShortName>
+					<CachePath>28/{2825D5F0-537C-FB27-C2F1-598659423E7F}.wem</CachePath>
+				</File>
+				<File Id="479431420" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>wallHit_snake.wav</ShortName>
+					<CachePath>9E/{9EE6F031-CEF9-1873-97AB-1EBCE98E5324}.wem</CachePath>
+				</File>
+				<File Id="566790295" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>270841-NS-12-Nature-Forest-Night-Crickets-Ambience.wav</ShortName>
+					<CachePath>57/{572B8A24-F205-34D0-B36E-CC2AD1E4AB47}.wem</CachePath>
+				</File>
+				<File Id="858924320" Language="English(US)" Streaming="false" Location="Memory">
+					<ShortName>EnterRoom_Dialouge.wav</ShortName>
+					<CachePath>8D/{8D73626B-6843-ED46-585B-1B427EA10222}.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="1156974621" Name="Play_AmbCricketLoop" ObjectPath="\Events\Ambience Events\Play_AmbCricketLoop" GUID="{A515B85A-EAC0-4439-8FA4-69CE0866F619}" Color="1" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="566790295"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2960666077" Name="Play_Hit" ObjectPath="\Events\SFX Events\Play_Hit" GUID="{2E8A26BB-5EC5-4F59-BBC9-998211C15E54}" Color="24" DurationType="OneShot" DurationMin="0.08256236" DurationMax="0.08256236">
+					<MediaRefs>
+						<MediaRef Id="479431420"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2513692853" Name="Play_MXOverworld" ObjectPath="\Events\Music Events\Play_MXOverworld" GUID="{21551B64-6577-4A5E-B425-DC19C479C3F3}" Color="2" DurationType="OneShot" DurationMin="73.41175" DurationMax="73.41175">
+					<MediaRefs>
+						<MediaRef Id="266850583"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2498808510" Name="Play_VOEnterRoom" ObjectPath="\Events\Dialouge Events\Play_VOEnterRoom" GUID="{F2096547-F34B-4F13-9A88-75E05E48DFAD}" Color="19" DurationType="OneShot" DurationMin="6.852354" DurationMax="6.852354">
+					<MediaRefs>
+						<MediaRef Id="858924320"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1114964412" Name="Start_Game" ObjectPath="\Events\Global Event\Start_Game" GUID="{559FE08D-8D2B-44CD-B684-48EC595D2AA5}" Color="4" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionPostEvent>
+						<ActionPostEventEntry Id="1156974621" Name="Play_AmbCricketLoop" ObjectPath="\Events\Ambience Events\Play_AmbCricketLoop" GUID="{A515B85A-EAC0-4439-8FA4-69CE0866F619}" Color="1"/>
+						<ActionPostEventEntry Id="2513692853" Name="Play_MXOverworld" ObjectPath="\Events\Music Events\Play_MXOverworld" GUID="{21551B64-6577-4A5E-B425-DC19C479C3F3}" Color="2"/>
+					</ActionPostEvent>
+				</Event>
+				<Event Id="210615102" Name="Stop_Game" ObjectPath="\Events\Global Event\Stop_Game" GUID="{29DBA886-26D2-4C0A-90AC-4F3E27CC26FB}" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+			<GameParameters>
+				<GameParameter Id="1493153371" Name="PlayerSpeed" ObjectPath="\Game Parameters\Default Work Unit\PlayerSpeed" GUID="{1D4D9E81-57CD-47A7-97C1-A8E19DF914B6}"/>
+				<GameParameter Id="2801359654" Name="PitchParameter" ObjectPath="\Game Parameters\Default Work Unit\PitchParameter" GUID="{A770513C-C6A5-463A-8075-F1466AE33930}"/>
+			</GameParameters>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{F68252A1-566F-E7E1-EE48-CCF5C1A398F9}</FileHash>
+</SoundBanksInfo>
